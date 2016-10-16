@@ -1,6 +1,6 @@
 ## Database
 * Account beheren op www.freesqldatabase.com
- * Username: **wouter.cypers@gmail.com **
+ * Username: **wouter.cypers@gmail.com**
  * Password: **Wouter!!!Mathias!!!Dylan!!!**
 * Database beheren via [www.phpmyadmin.co](www.phpmyadmin.co)
  * Host/Server: **sql7.freesqldatabase.com**
