@@ -8,3 +8,7 @@
  * Database user/Username: **sql7139719**
  * Database password: **nT6fJKVEci**
  * Port number: **3306**
+
+## External Libraries
+* [MySQL java connector](https://dev.mysql.com/downloads/file/?id=465644)
+
