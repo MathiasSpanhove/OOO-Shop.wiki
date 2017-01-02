@@ -6,7 +6,7 @@
  * Host/Server: **sql7.freesqldatabase.com**
  * Database name: **sql7139719**
  * Database user/Username: **sql7139719**
- * Database password: **nT6fJKVEci**
+ * Database password: **password**
  * Port number: **3306**
 
 ## External Libraries
